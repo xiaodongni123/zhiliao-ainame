@@ -1,0 +1,50 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+###
+
+GET http://127.0.0.1:8000/hello/User
+Accept: application/json
+
+###
+GET http://127.0.0.1:8000/mail/test?email=472756601@qq.com
+Accept: application/json
+
+
+###
+GET http://127.0.0.1:8000/auth/code?email=472756601@qq.com
+Accept: application/json
+
+###
+POST http://127.0.0.1:8000/auth/register
+Content-Type: application/json
+
+{
+"email": "472756601@qq.com",
+"username": "dongni",
+"password": "111111",
+"confirm_password": "111111",
+"code": "4727"
+}
+
+###
+POST http://127.0.0.1:8001/auth/login
+Content-Type: application/json
+
+{
+"email": "472756601@qq.com",
+"password": "111111"
+}
+
+###
+POST http://127.0.0.1:8001/name
+Content-Type: application/json
+
+{
+  "surname":"车",
+  "length":"两字",
+  "gender":"男",
+  "other":"要尽量大气一点"
+}
